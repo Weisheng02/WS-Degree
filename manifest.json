@@ -1,0 +1,62 @@
+{
+  "name": "Student Academic Portal",
+  "short_name": "Academic Portal",
+  "description": "A modern student academic management system with mobile-first design",
+  "start_url": "/ws/public/dashboard.php",
+  "scope": "/ws/public/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#003DA5",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%23003DA5' width='192' height='192'/><text x='50%' y='50%' font-size='120' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'>AP</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect fill='%23003DA5' width='512' height='512'/><text x='50%' y='50%' font-size='300' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'>AP</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity"],
+  "shortcuts": [
+    {
+      "name": "View Courses",
+      "short_name": "Courses",
+      "description": "Quick access to your courses",
+      "url": "/ws/public/courses.php",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%23003DA5' width='96' height='96'/><path fill='white' d='M24 30h48v8H24zm0 16h48v8H24zm0 16h48v8H24z'/></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Check Assignments",
+      "short_name": "Assignments",
+      "description": "View your pending assignments",
+      "url": "/ws/public/assignments.php",
+      "icons": [
+        {
+          "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'><rect fill='%23003DA5' width='96' height='96'/><path fill='white' d='M32 24h32v8H32zm0 16h32v8H32zm0 16h32v8H32zm0 16h32v8H32z'/></svg>",
+          "sizes": "96x96",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%23f9fafb' width='540' height='720'/><rect fill='%23003DA5' width='540' height='60'/><text x='270' y='30' font-size='20' font-weight='bold' fill='white' text-anchor='middle' dominant-baseline='central'>Academic Portal</text></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ]
+}
